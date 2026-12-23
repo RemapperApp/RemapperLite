@@ -50,7 +50,7 @@ Connect over Bluetooth or USB, then add the device in Remapper. Devices you donâ
 
 Other mice and keyboards use a plain list of buttons instead of a picture. We havenâ€™t tested them all, so some buttons may not be recognized. Product names belong to their owners, who are not affiliated with Remapper.
 
-**Download:** the full version and beta builds of Remapper are available from the official website, **<https://remapper.app>**.
+**Download:** the full version of Remapper is available from the official website, **<https://remapper.app>**.
 
 ## About this repository: Remapper Lite
 

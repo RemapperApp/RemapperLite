@@ -50,7 +50,7 @@ Remapper 是一个原生 Mac 软件，用来改变鼠标、键盘、遥控器上
 
 其他鼠标和键盘没有设备图，用按键列表来设置。我们没有逐一测试，个别按键可能认不出来。产品名称归各自所有者，他们与 Remapper 没有关联。
 
-**下载：** Remapper 完整版和测试版通过官网 **<https://remapper.app>** 下载。
+**下载：** Remapper 完整版通过官网 **<https://remapper.app>** 下载。
 
 ## 关于本仓库：Remapper Lite
 
