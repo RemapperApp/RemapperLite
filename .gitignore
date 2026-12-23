@@ -1,0 +1,9 @@
+.DS_Store
+# 编译产物
+dist-appstore/
+build/
+DerivedData/
+xcuserdata/
+*.provisionprofile
+*.keychain-db
+*.p8

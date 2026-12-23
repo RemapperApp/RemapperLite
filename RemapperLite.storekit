@@ -1,0 +1,21 @@
+{
+  "identifier" : "6D3A1E2B",
+  "nonRenewingSubscriptions" : [ ],
+  "products" : [
+    {
+      "displayPrice" : "4.99",
+      "familyShareable" : false,
+      "internalID" : "6740000001",
+      "localizations" : [
+        { "description" : "Unlimited keys in every configuration.", "displayName" : "Unlock Full Version", "locale" : "en_US" },
+        { "description" : "每份配置不限按键数量。", "displayName" : "解锁完整功能", "locale" : "zh_Hans" }
+      ],
+      "productID" : "app.remapper.lite.unlock",
+      "referenceName" : "Unlock Full Version",
+      "type" : "NonConsumable"
+    }
+  ],
+  "settings" : { "_failTransactionsEnabled" : false },
+  "subscriptionGroups" : [ ],
+  "version" : { "major" : 3, "minor" : 0 }
+}

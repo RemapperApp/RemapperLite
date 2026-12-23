@@ -1,0 +1,361 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		1160E43809B1A3AEA73A2D2A /* Profiles.swift in Sources */ = {isa = PBXBuildFile; fileRef = 84C24FDD10B30F5FD8D10D2F /* Profiles.swift */; };
+		3862FA1494BA010C567235EB /* Actions.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4F9DB2720EB59FF0616B8B58 /* Actions.swift */; };
+		6008A0848B157172233ADC48 /* AppIcon.icns in Resources */ = {isa = PBXBuildFile; fileRef = 1CCA7140C7C823A1B4A435FE /* AppIcon.icns */; };
+		7AA3088A1524D0925F2C2DE2 /* Shop.swift in Sources */ = {isa = PBXBuildFile; fileRef = 195C09DA86662CB49BBDD396 /* Shop.swift */; };
+		8C05811D771B1CAB281C585D /* en.json in Resources */ = {isa = PBXBuildFile; fileRef = 462DB7805B0E5A0CB29F893E /* en.json */; };
+		BC568ED4281A9DEA4955A1AF /* Views.swift in Sources */ = {isa = PBXBuildFile; fileRef = BC1F8669633DCE985C035C3E /* Views.swift */; };
+		C1AF250C31F90331111EF7EC /* main.swift in Sources */ = {isa = PBXBuildFile; fileRef = 280E7229BEC22CDA67D28643 /* main.swift */; };
+		E2B8B731475A0ADB706BE465 /* Lang.swift in Sources */ = {isa = PBXBuildFile; fileRef = A2705119BE4820A439528433 /* Lang.swift */; };
+		E9F7E6A2D264679AC0FE99D9 /* Core.swift in Sources */ = {isa = PBXBuildFile; fileRef = D76D53922BE81CEAE7EC8E61 /* Core.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		195C09DA86662CB49BBDD396 /* Shop.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Shop.swift; sourceTree = "<group>"; };
+		1CCA7140C7C823A1B4A435FE /* AppIcon.icns */ = {isa = PBXFileReference; lastKnownFileType = image.icns; path = AppIcon.icns; sourceTree = "<group>"; };
+		280E7229BEC22CDA67D28643 /* main.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = main.swift; sourceTree = "<group>"; };
+		462DB7805B0E5A0CB29F893E /* en.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = en.json; sourceTree = "<group>"; };
+		47BD0A646F99980117FD84AD /* RemapperLite.storekit */ = {isa = PBXFileReference; path = RemapperLite.storekit; sourceTree = "<group>"; };
+		4F9DB2720EB59FF0616B8B58 /* Actions.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Actions.swift; sourceTree = "<group>"; };
+		84C24FDD10B30F5FD8D10D2F /* Profiles.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Profiles.swift; sourceTree = "<group>"; };
+		A2705119BE4820A439528433 /* Lang.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Lang.swift; sourceTree = "<group>"; };
+		BC1F8669633DCE985C035C3E /* Views.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Views.swift; sourceTree = "<group>"; };
+		D76D53922BE81CEAE7EC8E61 /* Core.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Core.swift; sourceTree = "<group>"; };
+		E5B409CD36F4BD9F9FF9E269 /* RemapperLite.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = RemapperLite.app; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		1D2CB849ADD0D5F45A6FF8FF /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				E5B409CD36F4BD9F9FF9E269 /* RemapperLite.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		675D26B92DAC75578BBD1021 = {
+			isa = PBXGroup;
+			children = (
+				47BD0A646F99980117FD84AD /* RemapperLite.storekit */,
+				F5BC6C15A71EF411E7F81ACD /* assets */,
+				9AEDECE7CDDFEAE4A8AA54A4 /* remapper-lite-oss */,
+				1D2CB849ADD0D5F45A6FF8FF /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		9AEDECE7CDDFEAE4A8AA54A4 /* remapper-lite-oss */ = {
+			isa = PBXGroup;
+			children = (
+				4F9DB2720EB59FF0616B8B58 /* Actions.swift */,
+				D76D53922BE81CEAE7EC8E61 /* Core.swift */,
+				A2705119BE4820A439528433 /* Lang.swift */,
+				280E7229BEC22CDA67D28643 /* main.swift */,
+				84C24FDD10B30F5FD8D10D2F /* Profiles.swift */,
+				195C09DA86662CB49BBDD396 /* Shop.swift */,
+				BC1F8669633DCE985C035C3E /* Views.swift */,
+			);
+			name = "remapper-lite-oss";
+			path = .;
+			sourceTree = "<group>";
+		};
+		F5BC6C15A71EF411E7F81ACD /* assets */ = {
+			isa = PBXGroup;
+			children = (
+				1CCA7140C7C823A1B4A435FE /* AppIcon.icns */,
+				462DB7805B0E5A0CB29F893E /* en.json */,
+			);
+			path = assets;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		5405E95360C7A7FB7DF58EDB /* RemapperLite */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = E4C145C4FC3E15006C675E8E /* Build configuration list for PBXNativeTarget "RemapperLite" */;
+			buildPhases = (
+				A548F7D4ADE6C7427BB7CBD4 /* Sources */,
+				B6D855E789A7348FA18A938B /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = RemapperLite;
+			packageProductDependencies = (
+			);
+			productName = RemapperLite;
+			productReference = E5B409CD36F4BD9F9FF9E269 /* RemapperLite.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		95DC1FF00491E2B5534309FF /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1430;
+				TargetAttributes = {
+					5405E95360C7A7FB7DF58EDB = {
+						DevelopmentTeam = VTN8VNGWA4;
+					};
+				};
+			};
+			buildConfigurationList = 413469A678FF6B4F94702655 /* Build configuration list for PBXProject "RemapperLite" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = 675D26B92DAC75578BBD1021;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				5405E95360C7A7FB7DF58EDB /* RemapperLite */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		B6D855E789A7348FA18A938B /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				6008A0848B157172233ADC48 /* AppIcon.icns in Resources */,
+				8C05811D771B1CAB281C585D /* en.json in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		A548F7D4ADE6C7427BB7CBD4 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				3862FA1494BA010C567235EB /* Actions.swift in Sources */,
+				E9F7E6A2D264679AC0FE99D9 /* Core.swift in Sources */,
+				E2B8B731475A0ADB706BE465 /* Lang.swift in Sources */,
+				1160E43809B1A3AEA73A2D2A /* Profiles.swift in Sources */,
+				7AA3088A1524D0925F2C2DE2 /* Shop.swift in Sources */,
+				BC568ED4281A9DEA4955A1AF /* Views.swift in Sources */,
+				C1AF250C31F90331111EF7EC /* main.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		30E1F89F21982D5B9C609C87 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		3C9A952F5C26ED2C2FB6456F /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				BUILD_NUMBER = 1;
+				CODE_SIGN_ENTITLEMENTS = assets/app.entitlements;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = "$(BUILD_NUMBER)";
+				DEVELOPMENT_TEAM = VTN8VNGWA4;
+				ENABLE_HARDENED_RUNTIME = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "Remapper Lite";
+				INFOPLIST_KEY_CFBundleIconFile = AppIcon;
+				INFOPLIST_KEY_ITSAppUsesNonExemptEncryption = NO;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.utilities";
+				INFOPLIST_KEY_NSHumanReadableCopyright = "© 2026 HBB., Inc.";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = app.remapper.lite;
+				PRODUCT_NAME = "Remapper Lite";
+				SDKROOT = macosx;
+				SWIFT_VERSION = 5;
+			};
+			name = Debug;
+		};
+		5283441A62008640B5B451D1 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		94C541365DBC2DC26B37966C /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				BUILD_NUMBER = 1;
+				CODE_SIGN_ENTITLEMENTS = assets/app.entitlements;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = "$(BUILD_NUMBER)";
+				DEVELOPMENT_TEAM = VTN8VNGWA4;
+				ENABLE_HARDENED_RUNTIME = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "Remapper Lite";
+				INFOPLIST_KEY_CFBundleIconFile = AppIcon;
+				INFOPLIST_KEY_ITSAppUsesNonExemptEncryption = NO;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.utilities";
+				INFOPLIST_KEY_NSHumanReadableCopyright = "© 2026 HBB., Inc.";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = app.remapper.lite;
+				PRODUCT_NAME = "Remapper Lite";
+				SDKROOT = macosx;
+				SWIFT_VERSION = 5;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		413469A678FF6B4F94702655 /* Build configuration list for PBXProject "RemapperLite" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				5283441A62008640B5B451D1 /* Debug */,
+				30E1F89F21982D5B9C609C87 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		E4C145C4FC3E15006C675E8E /* Build configuration list for PBXNativeTarget "RemapperLite" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				3C9A952F5C26ED2C2FB6456F /* Debug */,
+				94C541365DBC2DC26B37966C /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 95DC1FF00491E2B5534309FF /* Project object */;
+}
