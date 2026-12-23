@@ -6,6 +6,12 @@
 
 <p align="center"><img src="docs/images/banner-en.png" alt="The free remapper for your Mac."></p>
 
+<p align="center">
+  <img src="docs/images/mouse.jpg" width="32%" alt="Mouse">
+  <img src="docs/images/keyboard.jpg" width="32%" alt="Keyboard">
+  <img src="docs/images/remote.jpg" width="32%" alt="Remote">
+</p>
+
 ## About Remapper
 
 **The free remapper for your Mac.** Give every spare button a job. One small native app for your mouse, keyboard and remote.
@@ -23,9 +29,26 @@ Remapper is a native Mac app that changes what the buttons on your mouse, keyboa
 - **Modifier combos** — Shortcuts with ⌘, ⌥, ⌃ and ⇧ can trigger an action too.
 - **Signal Test** — See the signal a button sends. It stays in memory and is never saved.
 - **Your language** — English and Chinese built in. Import a language pack for others.
-- **Mouse, keyboard and remote** — Connect over Bluetooth or USB, then add the device in Remapper. Devices you don’t add are left alone.
 
 macOS 14 or later · Apple silicon and Intel.
+
+### Mouse, keyboard and remote
+
+Connect over Bluetooth or USB, then add the device in Remapper. Devices you don’t add are left alone.
+
+**Mouse** — Logitech M720: side buttons, thumb button, wheel press and tilt
+
+![Remapper mouse settings](docs/images/ui-mouse-en.jpg)
+
+**Keyboard** — EK75 keyboard: keys and knob, with a second set while Fn is held
+
+![Remapper keyboard settings](docs/images/ui-keyboard-en.jpg)
+
+**Remote** — Xiaomi Bluetooth remote: all 13 buttons, including power and voice
+
+![Remapper remote settings](docs/images/ui-remote-en.jpg)
+
+Other mice and keyboards use a plain list of buttons instead of a picture. We haven’t tested them all, so some buttons may not be recognized. Product names belong to their owners, who are not affiliated with Remapper.
 
 **Download:** the full version and beta builds of Remapper are available from the official website, **<https://remapper.app>**.
 

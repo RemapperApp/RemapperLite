@@ -6,6 +6,12 @@
 
 <p align="center"><img src="docs/images/banner-zh.png" alt="Remapper，免费的 Mac 改键软件"></p>
 
+<p align="center">
+  <img src="docs/images/mouse.jpg" width="32%" alt="鼠标">
+  <img src="docs/images/keyboard.jpg" width="32%" alt="键盘">
+  <img src="docs/images/remote.jpg" width="32%" alt="遥控器">
+</p>
+
 ## 关于 Remapper
 
 **Remapper，免费的 Mac 改键软件。** 让闲着的按键都有用处。一个小巧的原生软件，管好鼠标、键盘和遥控器。
@@ -23,9 +29,26 @@ Remapper 是一个原生 Mac 软件，用来改变鼠标、键盘、遥控器上
 - **组合键触发**：带 ⌘、⌥、⌃、⇧ 的组合键，也能用来触发动作。
 - **信号测试**：看按键发出了什么信号。记录只在内存里，不保存。
 - **你的语言**：自带中文和英文，其他语言可以导入语言包。
-- **鼠标、键盘、遥控器**：用蓝牙或 USB 连上电脑，再到 Remapper 里添加。没添加的设备不受影响。
 
 需要 macOS 14 或更新，Apple 芯片和 Intel 都支持。
+
+### 鼠标、键盘、遥控器
+
+用蓝牙或 USB 连上电脑，再到 Remapper 里添加。没添加的设备不受影响。
+
+**鼠标**：罗技 M720，侧键、拇指键、滚轮按下和左右推
+
+![Remapper 鼠标设置界面](docs/images/ui-mouse-zh.jpg)
+
+**键盘**：EK75 键盘，按键和旋钮，按住 Fn 还有第二套
+
+![Remapper 键盘设置界面](docs/images/ui-keyboard-zh.jpg)
+
+**遥控器**：小米蓝牙遥控器，全部 13 个键，包括电源键和语音键
+
+![Remapper 遥控器设置界面](docs/images/ui-remote-zh.jpg)
+
+其他鼠标和键盘没有设备图，用按键列表来设置。我们没有逐一测试，个别按键可能认不出来。产品名称归各自所有者，他们与 Remapper 没有关联。
 
 **下载：** Remapper 完整版和测试版通过官网 **<https://remapper.app>** 下载。
 
