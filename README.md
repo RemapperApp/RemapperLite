@@ -4,7 +4,7 @@
 
 <p align="center">English · <a href="README.zh-CN.md">中文</a></p>
 
-<p align="center"><img src="docs/images/banner-en.png" alt="The free remapper for your Mac."></p>
+<p align="center"><img src="docs/images/hero-en.jpg" alt="The free remapper for your Mac."></p>
 
 <p align="center">
   <img src="docs/images/mouse.jpg" width="32%" alt="Mouse">

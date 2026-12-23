@@ -4,7 +4,7 @@
 
 <p align="center"><a href="README.md">English</a> · 中文</p>
 
-<p align="center"><img src="docs/images/banner-zh.png" alt="Remapper，免费的 Mac 改键软件"></p>
+<p align="center"><img src="docs/images/hero-zh.jpg" alt="Remapper，免费的 Mac 改键软件"></p>
 
 <p align="center">
   <img src="docs/images/mouse.jpg" width="32%" alt="鼠标">
